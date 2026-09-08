@@ -1,5 +1,11 @@
 import {BookData} from '@core/book-data';
 
+export const john_10_3 = new BookData(
+  "John 10:3 NKJV",
+  "3 “To him the doorkeeper opens, and the sheep hear his voice; and he calls his own sheep by †name and leads them out.",
+  "New King James"
+);
+
 export const john_10_11_15 = new BookData(
   "John 10:11-15 LSB",
   "10 The thief comes only to steal and kill and destroy; I came that they may have life, and have it abundantly. " +
