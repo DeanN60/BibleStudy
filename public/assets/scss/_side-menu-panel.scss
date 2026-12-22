@@ -25,25 +25,31 @@
   padding: 1em 0;
   line-height: 1rem;
 
+  nav,
+  menu,
   ul {
     margin: 0;
     padding: 0;
 
     a {
       color: var(--color-side-menu-text);
-      padding: 6px 10px;
+      padding: 4px 10px;
       text-decoration: none;
-      border-radius: 5px;
+      border-radius: 18px;
 
       &:hover {
         background-color: var(--color-side-menu-hover-background);
         color: var(--color-side-menu-hover-text);
       }
+
+      &.active {
+        outline: 1px solid var(--color-menu-active-outline);
+      }
     }
 
     > li {
       list-style-type: none;
-      padding: 6px;
+      padding: 8px;
       font-size: 11pt;
 
       &.primary-menu-item {

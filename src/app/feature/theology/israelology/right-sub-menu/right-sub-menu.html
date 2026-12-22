@@ -1,13 +1,14 @@
 <div class="right-side-menu-panel">
   <ul>
     <li class="primary-menu-item">
-      <a href="theology/israelology" aria-label="Israelology">
+      <a [routerLink]="['/theology/israelology']" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }"
+         aria-label="Israelology">
         Israelology
       </a>
     </li>
     <li>
-      <a href="theology/israelology/never-give-up" aria-label="Never Give Up">
-        Never Give Up
+      <a [routerLink]="['/theology/israelology/never-give-up']" routerLinkActive="active" aria-label="Never Give Up">
+        Never Give Up on Israel
       </a>
     </li>
   </ul>

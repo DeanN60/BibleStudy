@@ -1,10 +1,13 @@
 import {Component, input, ChangeDetectionStrategy} from '@angular/core';
 import {ClickOpen} from '@core/directive/click-open';
+import {RouterLink, RouterLinkActive} from '@angular/router';
 
 @Component({
   selector: 'app-right-sub-menu',
   imports: [
-    ClickOpen
+    ClickOpen,
+    RouterLink,
+    RouterLinkActive
   ],
   templateUrl: './right-sub-menu.html',
   styleUrl: '../eschatology.scss',

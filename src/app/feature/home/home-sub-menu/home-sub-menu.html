@@ -1,19 +1,24 @@
 <div class="left-side-menu-panel">
-  <ul>
+  <nav>
     <li class="primary-menu-item">
-      <a routerLink="/home">
+      <a routerLink="/home" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
         Home
       </a>
     </li>
     <li>
-      <a routerLink="/home/context">
+      <a routerLink="/home/context" routerLinkActive="active">
         Context
       </a>
     </li>
     <li>
-      <a routerLink="/home/interpretation">
+      <a routerLink="/home/interpretation" routerLinkActive="active">
         Interpretation
       </a>
     </li>
-  </ul>
+    <li>
+      <a routerLink="/home/key-versions" routerLinkActive="active">
+        Key Versions
+      </a>
+    </li>
+  </nav>
 </div>

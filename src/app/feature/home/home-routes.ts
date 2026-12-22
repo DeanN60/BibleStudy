@@ -18,5 +18,11 @@ export const home_routes: Route[] = [
     loadComponent: () => import('./interpretation/interpretation')
       .then(m => m.Interpretation),
     title: 'Interpretation'
+  },
+  {
+    path: 'key-versions',
+    loadChildren: () => import('./key-versions/key-versions-routes')
+      .then(m => m.key_versions_routes),
+    title: 'Key Versions'
   }
 ]

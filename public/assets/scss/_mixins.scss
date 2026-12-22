@@ -18,7 +18,7 @@
   display: grid;
   grid-template-areas:
     "left-menu-panel main-content-panel";
-  grid-template-columns: var(--left-side-panel-menu-width) auto;
+  grid-template-columns: var(--left-side-panel-menu-width) 1fr;
   @include mix-page-base;
 }
 
@@ -26,7 +26,7 @@
   display: grid;
   grid-template-areas:
     "left-menu-panel sub-main-content-panel right-menu-panel";
-  grid-template-columns: var(--left-side-panel-menu-width) auto var(--right-side-panel-menu-width);
+  grid-template-columns: var(--left-side-panel-menu-width) 1fr var(--right-side-panel-menu-width);
   @include mix-page-base;
 }
 

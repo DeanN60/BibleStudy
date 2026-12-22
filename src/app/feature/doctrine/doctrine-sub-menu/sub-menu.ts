@@ -1,10 +1,11 @@
 import {Component, ChangeDetectionStrategy} from '@angular/core';
-import {RouterLink} from '@angular/router';
+import {RouterLink, RouterLinkActive} from '@angular/router';
 
 @Component({
   selector: 'app-doctrine-sub-menu',
   imports: [
-    RouterLink
+    RouterLink,
+    RouterLinkActive
   ],
   templateUrl: './sub-menu.html',
   changeDetection: ChangeDetectionStrategy.Eager,
