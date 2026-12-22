@@ -1,7 +1,8 @@
 <div class="right-side-menu-panel">
   <ul>
     <li class="primary-menu-item">
-      <a href="theology/ecclesiology" aria-label="Ecclesiology">
+      <a [routerLink]="['/theology/ecclesiology']" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }"
+         aria-label="Ecclesiology">
         Ecclesiology
       </a>
     </li>

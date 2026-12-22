@@ -1,27 +1,27 @@
 <div class="left-side-menu-panel">
   <nav>
     <li class="primary-menu-item">
-      <a routerLink="/theology" routerLinkActive="active">
+      <a [routerLink]="['/theology']" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
         Theology
       </a>
     </li>
     <li>
-      <a routerLink="/theology/dispensation" routerLinkActive="active">
+      <a [routerLink]="['/theology/dispensation']" routerLinkActive="active">
         Dispensationalism
       </a>
     </li>
     <li>
-      <a routerLink="/theology/ecclesiology" routerLinkActive="active">
+      <a [routerLink]="['/theology/ecclesiology']" routerLinkActive="active">
         Ecclesiology
       </a>
     </li>
     <li>
-      <a routerLink="/theology/eschatology" routerLinkActive="active">
+      <a [routerLink]="['/theology/eschatology']" routerLinkActive="active">
         Eschatology
       </a>
     </li>
     <li>
-      <a routerLink="/theology/israelology" routerLinkActive="active">
+      <a [routerLink]="['/theology/israelology']" routerLinkActive="active">
         Israelology
       </a>
     </li>
