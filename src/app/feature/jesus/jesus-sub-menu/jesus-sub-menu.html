@@ -1,27 +1,27 @@
 <div class="left-side-menu-panel">
   <ul>
     <li class="primary-menu-item">
-      <a routerLink="/jesus">
+      <a routerLink="/jesus" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
         Jesus
       </a>
     </li>
     <li>
-      <a routerLink="/jesus/deity">
+      <a routerLink="/jesus/deity" routerLinkActive="active">
         Deity
       </a>
     </li>
     <li>
-      <a href="jesus/disciples" aria-label="Disciples">
+      <a href="jesus/disciples" routerLinkActive="active" aria-label="Disciples">
         Disciples
       </a>
     </li>
     <li>
-      <a routerLink="/jesus/incarnate">
+      <a routerLink="/jesus/incarnate" routerLinkActive="active">
         Incarnate
       </a>
     </li>
     <li>
-      <a routerLink="/jesus/ministry">
+      <a routerLink="/jesus/ministry" routerLinkActive="active">
         Ministry
       </a>
     </li>

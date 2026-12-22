@@ -25,6 +25,7 @@
   padding: 1em 0;
   line-height: 1rem;
 
+  nav,
   menu,
   ul {
     margin: 0;
@@ -39,6 +40,10 @@
       &:hover {
         background-color: var(--color-side-menu-hover-background);
         color: var(--color-side-menu-hover-text);
+      }
+
+      &.active {
+        outline: 1px solid var(--color-menu-active-outline);
       }
     }
 

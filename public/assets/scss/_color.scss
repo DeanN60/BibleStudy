@@ -20,6 +20,7 @@
   --color-menu-hover-text: hsl(var(--base-hue), 14%, 65%);
   --color-menu-background: hsl(var(--base-hue), 19%, 11%);
   --color-menu-hover-background: hsl(var(--base-hue), 18%, 34%);
+  --color-menu-active-outline: hsl(var(--base-hue), 18%, 34%);
 
   --color-side-menu-text: hsl(var(--base-hue), 0%, 0%); // updated
   --color-side-menu-hover-text: hsl(var(--base-hue), 1%, 5%); // updated
@@ -93,6 +94,7 @@
     --color-menu-hover-text: hsl(var(--base-hue), 14%, 65%);
     --color-menu-background: hsl(var(--base-hue), 19%, 11%);
     --color-menu-hover-background: hsl(var(--base-hue), 18%, 34%);
+    --color-menu-active-outline: hsl(var(--base-hue), 18%, 34%);
 
     --color-side-menu-text: hsl(var(--base-hue), 0%, 100%);
     --color-side-menu-hover-text: hsl(var(--base-hue), 14%, 100%);

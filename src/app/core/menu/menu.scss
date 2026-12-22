@@ -28,6 +28,10 @@
         color: var(--color-menu-hover-text);
         border-radius: 6px;
       }
+
+      &.active {
+        outline: 1px solid var(--color-menu-active-outline);
+      }
     }
   }
 }
