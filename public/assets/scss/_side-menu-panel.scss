@@ -78,20 +78,23 @@
         }
       }
 
-      ul li {
-        &:not(:first-child) {
-          display: none;
+      nav,
+      ul {
+        li {
+          &:not(:first-child) {
+            display: none;
+          }
+
+          &:not(:first-of-type) {
+            list-style-type: none;
+            text-indent: 0.5em;
+            font-size: 12pt;
+          }
         }
 
-        &:not(:first-of-type) {
-          list-style-type: none;
-          text-indent: 0.5em;
-          font-size: 12pt;
+        &:has(> li:first-child.is-open) li {
+          display: block;
         }
-      }
-
-      ul:has(> li:first-child.is-open) li {
-        display: block;
       }
     }
   }
