@@ -7,6 +7,9 @@ import {deut_31_6} from '@books/Deuteronomy/deut_31';
 import {hos_11_8_9} from '@books/Hosea/hos_11';
 import {jer_31_3} from '@books/Jeremiah/jer_31';
 import {isaiah_54_10} from '@books/Isaiah/isaiah_54';
+import {rom_6_1_14} from '@books/Romans/rom_6';
+import {iJohn_1_8_10} from '@books/I John/iJohn_1';
+import {isaiah_53_6} from '@books/Isaiah/isaiah_53';
 
 @Component({
   selector: 'app-never-give-up',
@@ -26,4 +29,7 @@ export class NeverGiveUp extends BasePageWithSubtitle {
   protected readonly hos_11_8_9 = hos_11_8_9;
   protected readonly jer_31_3 = jer_31_3;
   protected readonly isaiah_54_10 = isaiah_54_10;
+  protected readonly rom_6_1_14 = rom_6_1_14;
+  protected readonly iJohn_1_8_10 = iJohn_1_8_10;
+  protected readonly isaiah_53_6 = isaiah_53_6;
 }
