@@ -1,12 +1,13 @@
 <div class="right-side-menu-panel">
   <ul>
     <li class="primary-menu-item">
-      <a href="doctrine/infallibility" aria-label="Infallibility of Scripture">
+      <a [routerLink]="['/doctrine/infallibility']" routerLinkActive="active"
+         [routerLinkActiveOptions]="{ exact: true }" aria-label="Infallibility of Scripture">
         Infallibility of Scripture
       </a>
     </li>
     <li>
-      <a href="doctrine/infallibility/god-breathed" aria-label="God Breathed">
+      <a [routerLink]="['/doctrine/infallibility/god-breathed']" routerLinkActive="active" aria-label="God Breathed">
         God Breathed
       </a>
     </li>
