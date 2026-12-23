@@ -1,17 +1,18 @@
 <div class="right-side-menu-panel">
   <ul>
     <li class="primary-menu-item">
-      <a href="jesus/ministry" aria-label="Jesus">
+      <a [routerLink]="['/jesus/ministry']" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }"
+         aria-label="Jesus">
         Ministry
       </a>
     </li>
     <li>
-      <a href="jesus/ministry/healing" aria-label="Healing">
+      <a [routerLink]="['/jesus/ministry/healing']" routerLinkActive="active" aria-label="Healing">
         Healing
       </a>
     </li>
     <li>
-      <a href="jesus/ministry/teaching" aria-label="Teaching">
+      <a [routerLink]="['/jesus/ministry/teaching']" routerLinkActive="active" aria-label="Teaching">
         Teaching
       </a>
     </li>
