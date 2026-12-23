@@ -1,12 +1,13 @@
 <div class="right-side-menu-panel">
   <menu>
     <li class="key-point">
-      <a href="./home/key-versions">
+      <a [routerLink]="['/home/key-versions']" routerLinkActive="active"
+         [routerLinkActiveOptions]="{ exact: true }">
         Key Versions
       </a>
     </li>
     <li>
-      <a href="./home/key-versions/textus-receptus">
+      <a [routerLink]="['/home/key-versions/textus-receptus']" routerLinkActive="active">
         Textus Receptus
       </a>
     </li>
