@@ -32,6 +32,12 @@ export const theology_routes: Routes = [
     title: 'Reformed',
   },
   {
+    path: 'systematic',
+    loadChildren: () => import('./systematic/systematic-routes')
+      .then(m => m.systematic_routes),
+    title: 'Systematic',
+  },
+  {
     path: 'ecclesiology',
     loadChildren: () => import('./ecclesiology/ecclesiology-routes')
       .then(m => m.ecclesiology_routes),
