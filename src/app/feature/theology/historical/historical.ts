@@ -1,5 +1,5 @@
 import {ChangeDetectionStrategy, Component} from '@angular/core';
-import {RightSubMenu} from '../dispensation/right-sub-menu/right-sub-menu';
+import {RightSubMenu} from './right-sub-menu/right-sub-menu';
 import {BasePageWithSubtitle} from '@core/base-page-with-subtitle/base-page-with-subtitle';
 import {Definition, iDefinition} from '@core/definition/definition';
 import {TheologySubMenu} from "../theology-sub-menu/theology-sub-menu";
