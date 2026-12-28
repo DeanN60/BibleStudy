@@ -2,14 +2,14 @@ import { Component } from '@angular/core';
 import {RouterLink, RouterLinkActive} from '@angular/router';
 
 @Component({
-  selector: 'app-sub-menu',
+  selector: 'app-right-sub-menu',
   imports: [
     RouterLink,
     RouterLinkActive
   ],
-  templateUrl: './sub-menu.html',
-  styleUrl: './sub-menu.scss',
+  templateUrl: './right-sub-menu.html',
+  styleUrl: './right-sub-menu.scss',
 })
-export class SubMenu {
+export class RightSubMenu {
 
 }

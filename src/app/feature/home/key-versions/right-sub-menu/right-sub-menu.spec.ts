@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { SubMenu } from './sub-menu';
+import { RightSubMenu } from './right-sub-menu';
 
-describe('SubMenu', () => {
-  let component: SubMenu;
-  let fixture: ComponentFixture<SubMenu>;
+describe('RightSubMenu', () => {
+  let component: RightSubMenu;
+  let fixture: ComponentFixture<RightSubMenu>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [SubMenu]
+      imports: [RightSubMenu]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(SubMenu);
+    fixture = TestBed.createComponent(RightSubMenu);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });
