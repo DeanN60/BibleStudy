@@ -5,7 +5,7 @@ import {provideRouter} from '@angular/router';
 import {provideHttpClient} from '@angular/common/http';
 import {provideHttpClientTesting} from '@angular/common/http/testing';
 
-describe('SubMenu', () => {
+describe('RightSubMenu', () => {
   let component: SubMenu;
   let fixture: ComponentFixture<SubMenu>;
 
