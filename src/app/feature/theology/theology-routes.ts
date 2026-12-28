@@ -8,6 +8,12 @@ export const theology_routes: Routes = [
     title: 'Theology',
   },
   {
+    path: 'covenant',
+    loadChildren: () => import('./covenant/covenant-routes')
+      .then(m => m.covenant_routes),
+    title: 'Covenant',
+  },
+  {
     path: 'dispensation',
     loadChildren: () => import('./dispensation/dispensation-routes')
       .then(m => m.dispensation_routes),
