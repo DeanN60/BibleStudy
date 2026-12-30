@@ -21,7 +21,7 @@ export const john_10_26 = new BookData(
   "John 10:26 LSB",
   "26 But you do not believe because you are not of My sheep.",
   "Bibles, Steadfast; Foundation, The Lockman . The Legacy Standard Bible - LSB (p. 3595). 316 Publishing, Inc.. Kindle Edition. "
-)
+);
 
 export const john_10_27_29 = new BookData(
   "John 10:27-29 LSB",
@@ -29,4 +29,10 @@ export const john_10_27_29 = new BookData(
   "28 and I give eternal life to them, and they will never perish—ever; and no one will snatch them out of My hand. " +
   "29 My Father, who has given them to Me, is greater than all; and no one is able to snatch them out of the Father’s hand.",
   "Bibles, Steadfast; Foundation, The Lockman . The Legacy Standard Bible - LSB (p. 3595). 316 Publishing, Inc.. Kindle Edition. "
-)
+);
+
+export const john_10_30 = new BookData(
+  "John 10:30 NKJV",
+  "30 I and the Father are one.”",
+  "Bibles, Steadfast; Foundation, The Lockman . The Legacy Standard Bible - LSB (p. 3595). 316 Publishing, Inc.. Kindle Edition. "
+);
