@@ -44,7 +44,7 @@ describe('SolaDeoGloria Component', () => {
   });
 
   it('should set the correct pageSubtitle from BasePageWithSubtitle', () => {
-    expect(component.pageSubtitle).toBe('Five Sola - Sola Deo Gloria');
+    expect(component.pageSubtitle).toBe('Sola Deo Gloria');
   });
 
   it('should expose scripture references to the template', () => {

@@ -30,7 +30,7 @@ describe('SolaSriptura', () => {
   });
 
   it('should have the correct pageSubtitle', () => {
-    expect(component.pageSubtitle).toBe('Five Sola - Sola Scriptura');
+    expect(component.pageSubtitle).toBe('Sola Scriptura');
   });
 
   it('should expose iiTim_3_16_17 property', () => {

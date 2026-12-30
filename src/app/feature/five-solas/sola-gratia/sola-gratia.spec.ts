@@ -33,7 +33,7 @@ describe('SolaGratia', () => {
   });
 
   it('should set the pageSubtitle correctly', () => {
-    expect(component.pageSubtitle).toBe('Five Sola - Sola Gratia');
+    expect(component.pageSubtitle).toBe('Sola Gratia');
   });
 
   it('should assign scripture references correctly', () => {

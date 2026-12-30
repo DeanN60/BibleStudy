@@ -1,6 +1,9 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import {ComponentFixture, TestBed} from '@angular/core/testing';
 
-import { RaptureOfPaul } from './rapture-of-paul';
+import {RaptureOfPaul} from './rapture-of-paul';
+import {provideRouter} from '@angular/router';
+import {provideHttpClient} from '@angular/common/http';
+import {provideHttpClientTesting} from '@angular/common/http/testing';
 
 describe('RaptureOfPaul', () => {
   let component: RaptureOfPaul;
@@ -8,9 +11,13 @@ describe('RaptureOfPaul', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [RaptureOfPaul]
-    })
-    .compileComponents();
+      imports: [RaptureOfPaul],
+      providers: [
+        provideRouter([]),
+        provideHttpClient(),
+        provideHttpClientTesting()
+      ]
+    }).compileComponents();
 
     fixture = TestBed.createComponent(RaptureOfPaul);
     component = fixture.componentInstance;

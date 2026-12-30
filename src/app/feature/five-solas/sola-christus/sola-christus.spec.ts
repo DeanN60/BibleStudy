@@ -41,7 +41,7 @@ describe('SolaChristus Component', () => {
   });
 
   it('should set the correct pageSubtitle', () => {
-    expect(component.pageSubtitle).toBe('Five Sola - Sola Christus');
+    expect(component.pageSubtitle).toBe('Sola Christus');
   });
 
   it('should bind the scripture constants correctly', () => {

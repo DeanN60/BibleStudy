@@ -1,6 +1,9 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import {ComponentFixture, TestBed} from '@angular/core/testing';
 
-import { LegioIiiCyrenaica } from './legio-iii-cyrenaica';
+import {LegioIiiCyrenaica} from './legio-iii-cyrenaica';
+import {provideRouter} from '@angular/router';
+import {provideHttpClient} from '@angular/common/http';
+import {provideHttpClientTesting} from '@angular/common/http/testing';
 
 describe('LegioIiiCyrenaica', () => {
   let component: LegioIiiCyrenaica;
@@ -8,9 +11,13 @@ describe('LegioIiiCyrenaica', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [LegioIiiCyrenaica]
-    })
-    .compileComponents();
+      imports: [LegioIiiCyrenaica],
+      providers: [
+        provideRouter([]),
+        provideHttpClient(),
+        provideHttpClientTesting()
+      ]
+    }).compileComponents();
 
     fixture = TestBed.createComponent(LegioIiiCyrenaica);
     component = fixture.componentInstance;

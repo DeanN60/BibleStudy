@@ -1,5 +1,8 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { Covenant } from './covenant';
+import {ComponentFixture, TestBed} from '@angular/core/testing';
+import {Covenant} from './covenant';
+import {provideRouter} from '@angular/router';
+import {provideHttpClient} from '@angular/common/http';
+import {provideHttpClientTesting} from '@angular/common/http/testing';
 
 describe('Covenant', () => {
   let component: Covenant;
@@ -7,9 +10,13 @@ describe('Covenant', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Covenant]
-    })
-      .compileComponents();
+      imports: [Covenant],
+      providers: [
+        provideRouter([]),
+        provideHttpClient(),
+        provideHttpClientTesting()
+      ]
+    }).compileComponents();
 
     fixture = TestBed.createComponent(Covenant);
     component = fixture.componentInstance;

@@ -1,6 +1,9 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import {ComponentFixture, TestBed} from '@angular/core/testing';
 
-import { TempleDestructionSeventyAd } from './temple-destruction-seventy-ad';
+import {TempleDestructionSeventyAd} from './temple-destruction-seventy-ad';
+import {provideRouter} from '@angular/router';
+import {provideHttpClient} from '@angular/common/http';
+import {provideHttpClientTesting} from '@angular/common/http/testing';
 
 describe('TempleDestructionSeventyAd', () => {
   let component: TempleDestructionSeventyAd;
@@ -8,9 +11,13 @@ describe('TempleDestructionSeventyAd', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [TempleDestructionSeventyAd]
-    })
-    .compileComponents();
+      imports: [TempleDestructionSeventyAd],
+      providers: [
+        provideRouter([]),
+        provideHttpClient(),
+        provideHttpClientTesting()
+      ]
+    }).compileComponents();
 
     fixture = TestBed.createComponent(TempleDestructionSeventyAd);
     component = fixture.componentInstance;

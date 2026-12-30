@@ -42,7 +42,7 @@ describe('SolaFide', () => {
   });
 
   it('should set the page subtitle correctly', () => {
-    expect(component.pageSubtitle).toBe('Five Sola - Sola Fide');
+    expect(component.pageSubtitle).toBe('Sola Fide');
   });
 
   it('should expose scripture references', () => {

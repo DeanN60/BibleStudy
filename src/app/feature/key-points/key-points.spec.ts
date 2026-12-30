@@ -1,6 +1,9 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import {ComponentFixture, TestBed} from '@angular/core/testing';
 
-import { KeyPoints } from './key-points';
+import {KeyPoints} from './key-points';
+import {provideRouter} from '@angular/router';
+import {provideHttpClient} from '@angular/common/http';
+import {provideHttpClientTesting} from '@angular/common/http/testing';
 
 describe('KeyPoints', () => {
   let component: KeyPoints;
@@ -8,9 +11,13 @@ describe('KeyPoints', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [KeyPoints]
-    })
-    .compileComponents();
+      imports: [KeyPoints],
+      providers: [
+        provideRouter([]),
+        provideHttpClient(),
+        provideHttpClientTesting()
+      ]
+    }).compileComponents();
 
     fixture = TestBed.createComponent(KeyPoints);
     component = fixture.componentInstance;
