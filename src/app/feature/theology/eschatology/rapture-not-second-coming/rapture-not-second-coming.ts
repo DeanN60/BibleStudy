@@ -17,7 +17,7 @@ import {iThessalonians_4_16_17} from '@books/I Thessalonians/iThessalonians_4';
   styleUrl: '../eschatology.scss',
 })
 export class RaptureNotSecondComing extends BasePageWithSubtitle {
-  override pageSubtitle = "Eschatology - Rapture Not Second Coming";
+  override pageSubtitle = "Rapture Not Second Coming";
   protected readonly iThessalonians_1_10 = iThessalonians_1_10;
   protected readonly iThessalonians_4_16_17 = iThessalonians_4_16_17;
 }

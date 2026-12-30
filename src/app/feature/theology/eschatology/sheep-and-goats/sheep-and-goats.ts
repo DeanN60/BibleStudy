@@ -17,7 +17,7 @@ import {matt_25_31_33, matt_25_34_40, matt_25_41_45} from '@books/Matthew/matt_2
   styleUrl: '../eschatology.scss',
 })
 export class SheepAndGoats extends BasePageWithSubtitle {
-  override pageSubtitle = "Eschatology - Sheep And Goats";
+  override pageSubtitle = "Sheep And Goats";
 
   protected readonly matt_25_31_33 = matt_25_31_33;
   protected readonly matt_25_34_40 = matt_25_34_40;

@@ -18,7 +18,7 @@ import {isaiah_26_19_21} from '@books/Isaiah/isaiah_26';
   styleUrl: '../eschatology.scss',
 })
 export class RaptureOfChurch extends BasePageWithSubtitle {
-  override pageSubtitle = "Eschatology - Rapture of Church";
+  override pageSubtitle = "Rapture of Church";
   protected readonly iCor_15_51_52 = iCor_15_51_52;
   protected readonly iThessalonians_4_16_17 = iThessalonians_4_16_17;
   protected readonly isaiah_26_19_21 = isaiah_26_19_21;

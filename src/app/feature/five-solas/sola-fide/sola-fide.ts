@@ -16,7 +16,7 @@ import {rom_4_4_5} from '@books/Romans/rom_4';
   styleUrl: '../five-solas.scss',
 })
 export class SolaFide extends BasePageWithSubtitle {
-    override pageSubtitle = 'Five Sola - Sola Fide';
+    override pageSubtitle = 'Sola Fide';
 
   protected readonly rom_3_28 = rom_3_28;
   protected readonly eph_2_8_9 = eph_2_8_9;

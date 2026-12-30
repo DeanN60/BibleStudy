@@ -15,7 +15,7 @@ import {iJohn_5_11_12} from '@books/I John/iJohn_5';
   styleUrl: '../five-solas.scss',
 })
 export class SolaChristus extends BasePageWithSubtitle {
-    override pageSubtitle = 'Five Sola - Sola Christus';
+    override pageSubtitle = 'Sola Christus';
 
   protected readonly john_14_6 = john_14_6;
   protected readonly iJohn_5_11_12 = iJohn_5_11_12;

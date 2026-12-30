@@ -23,7 +23,7 @@ import {rev_4_1} from '@books/Revelation/rev_4';
   styleUrl: '../eschatology.scss',
 })
 export class PreTrib extends BasePageWithSubtitle {
-  override pageSubtitle = "Eschatology - Pre-Tribulation";
+  override pageSubtitle = "Pre-Tribulation";
 
   protected readonly againstHereChap29p1 = againstHereChap29p1;
   protected readonly iThessalonians_4_13_18 = iThessalonians_4_13_18;

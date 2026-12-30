@@ -21,7 +21,7 @@ import {zech_14_2_4, zech_14_4} from '@books/Zechariah/zech_14';
   styleUrl: '../eschatology.scss',
 })
 export class SecondComingNotRapture extends BasePageWithSubtitle {
-  override pageSubtitle = "Eschatology - Second Coming Not Rapture";
+  override pageSubtitle = "Second Coming Not Rapture";
   protected readonly rev_1_7 = rev_1_7;
   protected readonly rev_19_11_16 = rev_19_11_16;
   protected readonly iiThessalonians_2_8 = iiThessalonians_2_8;

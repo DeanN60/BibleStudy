@@ -13,6 +13,6 @@ import {RightSubMenu} from '../right-sub-menu/right-sub-menu';
   styleUrl: '../temple-destruction-seventy-ad.scss',
 })
 export class LegioIiiGallica extends BasePageWithSubtitle {
-  override pageSubtitle = 'Temple Destruction 70 AD - Legio III Gallica';
+  override pageSubtitle = 'Legio III Gallica';
 
 }

@@ -16,7 +16,7 @@ import {RightSubMenu} from './right-sub-menu/right-sub-menu';
   styleUrls: ['../key-points.scss', './temple-destruction-seventy-ad.scss']
 })
 export class TempleDestructionSeventyAd extends BasePageWithSubtitle {
-  override pageSubtitle = 'Key Points - Temple Destruction 70AD';
+  override pageSubtitle = 'Temple Destruction 70AD';
 
   protected readonly daniel_9_26 = daniel_9_26;
 }

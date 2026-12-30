@@ -13,5 +13,5 @@ import {RightSubMenu} from '../right-sub-menu/right-sub-menu';
   styleUrl: '../temple-destruction-seventy-ad.scss'
 })
 export class LegioVMacedonica extends BasePageWithSubtitle {
-  override pageSubtitle = 'Temple Destruction 70 AD - Legio V Macedonica';
+  override pageSubtitle = 'Legio V Macedonica';
 }

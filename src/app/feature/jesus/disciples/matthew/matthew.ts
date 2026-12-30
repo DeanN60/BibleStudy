@@ -17,7 +17,7 @@ import {matt_9_9} from '@books/Matthew/matt_9';
   styleUrl: '../disciples.scss',
 })
 export class Matthew extends BasePageWithSubtitle {
-  override pageSubtitle = "Disciples - Matthew";
+  override pageSubtitle = "Matthew";
 
   protected readonly matt_9_9 = matt_9_9;
 }

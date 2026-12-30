@@ -17,7 +17,7 @@ import {hebrews_11_5} from '@books/Hebrews/hebrews_11';
   styleUrl: '../eschatology.scss',
 })
 export class RaptureOfEnoch extends BasePageWithSubtitle {
-  override pageSubtitle = "Eschatology - Rapture of Enoch";
+  override pageSubtitle = "Rapture of Enoch";
   protected readonly gen_5_24 = gen_5_24;
   protected readonly hebrews_11_5 = hebrews_11_5;
 }

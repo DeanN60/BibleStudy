@@ -14,6 +14,6 @@ import {BasePageWithSubtitle} from '@core/base-page-with-subtitle/base-page-with
   styleUrl: '../disciples.scss',
 })
 export class Andrew extends BasePageWithSubtitle {
-    override pageSubtitle = "Disciples - Andrew";
+    override pageSubtitle = "Andrew";
 
 }

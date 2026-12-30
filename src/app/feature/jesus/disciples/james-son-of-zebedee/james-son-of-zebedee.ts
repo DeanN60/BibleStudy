@@ -14,6 +14,6 @@ import {RightSubMenu} from '../right-sub-menu/right-sub-menu';
   styleUrl: '../disciples.scss',
 })
 export class JamesSonOfZebedee extends BasePageWithSubtitle {
-    override pageSubtitle = "Disciples - James son of Zebedee";
+    override pageSubtitle = "James son of Zebedee";
 
 }

@@ -16,6 +16,6 @@ import {iiCor_12_2_4} from '@books/II Corinithians/iiCor_12';
   styleUrl: '../eschatology.scss',
 })
 export class RaptureOfPaul extends BasePageWithSubtitle {
-  override pageSubtitle = "Eschatology - Rapture of Paul";
+  override pageSubtitle = "Rapture of Paul";
   protected readonly iiCor_12_2_4 = iiCor_12_2_4;
 }

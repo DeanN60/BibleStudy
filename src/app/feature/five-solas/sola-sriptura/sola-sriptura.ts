@@ -14,7 +14,7 @@ import {iiTim_3_16_17} from '@books/II Timothy/iiTim_3';
   styleUrl: '../five-solas.scss',
 })
 export class SolaSriptura extends BasePageWithSubtitle {
-    override pageSubtitle = 'Five Sola - Sola Scriptura';
+    override pageSubtitle = 'Sola Scriptura';
 
   protected readonly iiTim_3_16_17 = iiTim_3_16_17;
 }

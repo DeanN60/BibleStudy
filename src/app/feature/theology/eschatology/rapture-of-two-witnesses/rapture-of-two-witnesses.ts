@@ -16,6 +16,6 @@ import {rev_11_11_12} from '@books/Revelation/rev_11';
   styleUrl: '../eschatology.scss',
 })
 export class RaptureOfTwoWitnesses extends BasePageWithSubtitle {
-  override pageSubtitle = "Eschatology - Rapture of Two Witnesses";
+  override pageSubtitle = "Rapture of Two Witnesses";
   protected readonly rev_11_11_12 = rev_11_11_12;
 }

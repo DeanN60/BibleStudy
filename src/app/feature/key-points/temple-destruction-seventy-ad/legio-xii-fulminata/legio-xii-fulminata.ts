@@ -13,5 +13,5 @@ import {RightSubMenu} from '../right-sub-menu/right-sub-menu';
   styleUrl: '../temple-destruction-seventy-ad.scss',
 })
 export class LegioXiiFulminata extends BasePageWithSubtitle {
-  override pageSubtitle = 'Temple Destruction 70 AD - Legio XII Fulminata';
+  override pageSubtitle = 'Legio XII Fulminata';
 }

@@ -23,7 +23,7 @@ import {isaiah_53_6} from '@books/Isaiah/isaiah_53';
   styleUrl: '../israelology.scss',
 })
 export class NeverGiveUp extends BasePageWithSubtitle {
-  override pageSubtitle = "Israelology - Never Give Up on Israel";
+  override pageSubtitle = "Never Give Up on Israel";
 
   protected readonly deut_31_6 = deut_31_6;
   protected readonly hos_11_8_9 = hos_11_8_9;

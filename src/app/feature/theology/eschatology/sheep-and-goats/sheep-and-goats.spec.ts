@@ -43,7 +43,7 @@ describe('SheepAndGoats Component', () => {
   });
 
   it('should have the correct page subtitle', () => {
-    expect(component.pageSubtitle).toBe('Eschatology - Sheep And Goats');
+    expect(component.pageSubtitle).toBe('Sheep And Goats');
   });
 
   it('should expose scripture properties', () => {

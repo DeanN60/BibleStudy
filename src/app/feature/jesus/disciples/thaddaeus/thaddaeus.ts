@@ -14,6 +14,6 @@ import {RightSubMenu} from '../right-sub-menu/right-sub-menu';
   styleUrl: '../disciples.scss',
 })
 export class Thaddaeus extends BasePageWithSubtitle {
-    override pageSubtitle = "Disciples - Thaddaeus";
+    override pageSubtitle = "Thaddaeus";
 
 }

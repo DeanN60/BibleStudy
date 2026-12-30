@@ -15,7 +15,7 @@ import {eph_2_8_9} from '@books/Ephesians/eph_2';
   styleUrl: '../five-solas.scss',
 })
 export class SolaGratia extends BasePageWithSubtitle {
-    override pageSubtitle = "Five Sola - Sola Gratia";
+    override pageSubtitle = "Sola Gratia";
 
   protected readonly titus_3_4_5 = titus_3_4_5;
   protected readonly eph_2_8_9 = eph_2_8_9;

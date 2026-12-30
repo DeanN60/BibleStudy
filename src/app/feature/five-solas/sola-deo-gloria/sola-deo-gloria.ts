@@ -15,7 +15,7 @@ import {isaiah_48_11} from '@books/Isaiah/isaiah_48';
   styleUrl: '../five-solas.scss',
 })
 export class SolaDeoGloria extends BasePageWithSubtitle {
-    override pageSubtitle = 'Five Sola - Sola Deo Gloria';
+    override pageSubtitle = 'Sola Deo Gloria';
 
   protected readonly isaiah_42_8 = isaiah_42_8;
   protected readonly isaiah_48_11 = isaiah_48_11;

@@ -16,6 +16,6 @@ import {iiKings_2_11_12} from '@books/II Kings/iiKings_2';
   styleUrl: '../eschatology.scss',
 })
 export class RaptureOfElijah extends BasePageWithSubtitle {
-  override pageSubtitle = "Eschatology - Rapture of Elijah";
+  override pageSubtitle = "Rapture of Elijah";
   protected readonly iiKings_2_11_12 = iiKings_2_11_12;
 }

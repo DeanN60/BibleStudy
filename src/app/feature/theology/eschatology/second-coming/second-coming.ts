@@ -18,7 +18,7 @@ import {acts_1_11} from '@books/Acts/acts_1';
   styleUrl: '../eschatology.scss',
 })
 export class SecondComing extends BasePageWithSubtitle {
-  override pageSubtitle = "Eschatology - Second Coming";
+  override pageSubtitle = "Second Coming";
   protected readonly rev_1_7 = rev_1_7;
   protected readonly matt_24_30 = matt_24_30;
   protected readonly acts_1_11 = acts_1_11;

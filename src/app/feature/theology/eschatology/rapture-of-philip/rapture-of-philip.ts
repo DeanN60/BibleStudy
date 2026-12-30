@@ -16,6 +16,6 @@ import {acts_8_39_40} from '@books/Acts/acts_8';
   styleUrl: '../eschatology.scss',
 })
 export class RaptureOfPhilip extends BasePageWithSubtitle {
-  override pageSubtitle = "Eschatology - Rapture of Philip";
+  override pageSubtitle = "Rapture of Philip";
   protected readonly acts_8_39_40 = acts_8_39_40;
 }

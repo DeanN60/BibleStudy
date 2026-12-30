@@ -14,6 +14,6 @@ import {RightSubMenu} from '../right-sub-menu/right-sub-menu';
   styleUrl: '../disciples.scss',
 })
 export class John extends BasePageWithSubtitle {
-    override pageSubtitle = "Disciples - John";
+    override pageSubtitle = "John";
 
 }

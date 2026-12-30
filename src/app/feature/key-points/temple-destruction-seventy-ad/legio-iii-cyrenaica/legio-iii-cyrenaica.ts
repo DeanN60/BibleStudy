@@ -13,6 +13,6 @@ import {BasePageWithSubtitle} from '@core/base-page-with-subtitle/base-page-with
   styleUrl: '../temple-destruction-seventy-ad.scss',
 })
 export class LegioIiiCyrenaica extends BasePageWithSubtitle {
-  override pageSubtitle = 'Temple Destruction 70 AD - Legio III Cyrenaica';
+  override pageSubtitle = 'Legio III Cyrenaica';
 
 }

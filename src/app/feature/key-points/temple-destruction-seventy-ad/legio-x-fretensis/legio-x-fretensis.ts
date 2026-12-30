@@ -13,6 +13,6 @@ import {RightSubMenu} from '../right-sub-menu/right-sub-menu';
   styleUrl: '../temple-destruction-seventy-ad.scss',
 })
 export class LegioXFretensis extends BasePageWithSubtitle {
-    override pageSubtitle = 'Temple Destruction 70 AD - Legio X Fretensis';
+    override pageSubtitle = 'Legio X Fretensis';
 
 }

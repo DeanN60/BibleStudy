@@ -17,7 +17,7 @@ import {acts_1_9_11} from '@books/Acts/acts_1';
   styleUrl: '../eschatology.scss',
 })
 export class RaptureOfJesus extends BasePageWithSubtitle {
-  override pageSubtitle = "Eschatology - Rapture of Jesus";
+  override pageSubtitle = "Rapture of Jesus";
   protected readonly rev_12_5 = rev_12_5;
   protected readonly acts_1_9_11 = acts_1_9_11;
 }

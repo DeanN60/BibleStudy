@@ -25,7 +25,7 @@ import {acts_2_20_21} from '@books/Acts/acts_2';
   styleUrl: '../eschatology.scss',
 })
 export class DayOfTheLord extends BasePageWithSubtitle {
-  override pageSubtitle = "Eschatology - Day of The Lord";
+  override pageSubtitle = "Day of The Lord";
 
   protected readonly amos_5_18_20 = amos_5_18_20;
   protected readonly joel_2_1_2 = joel_2_1_2;

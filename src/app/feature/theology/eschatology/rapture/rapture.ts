@@ -17,7 +17,7 @@ import {iThessalonians_4_16_17} from '@books/I Thessalonians/iThessalonians_4';
   styleUrl: '../eschatology.scss',
 })
 export class Rapture extends BasePageWithSubtitle {
-  override pageSubtitle = "Eschatology - Rapture";
+  override pageSubtitle = "Rapture";
   protected readonly iCor_15_51_52 = iCor_15_51_52;
   protected readonly iThessalonians_4_16_17 = iThessalonians_4_16_17;
 }
