@@ -33,6 +33,7 @@
     display: none;
     width: 600px;
     background-color: var(--color-book-text-background);
+    @include mixins.mix-box-shadow;
 
     .book {
       &-reference {
