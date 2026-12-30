@@ -88,15 +88,13 @@
 
     .definition-word {
       visibility: hidden;
+      display: none;
     }
   }
 }
 
 .definition-card {
-  --offset: -1.53rem;
   display: none;
   position: relative;
-  top: var(--offset);
-  margin-bottom: var(--offset);
   @include mixins.mix-box-shadow;
 }
