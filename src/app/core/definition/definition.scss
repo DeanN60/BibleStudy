@@ -64,7 +64,8 @@
 }
 
 .definition-container {
-  width: fit-content;
+  position: relative;
+  min-width: fit-content;
   background-color: transparent;
 
   .definition-word {
@@ -84,11 +85,14 @@
     .definition-card {
       display: block;
       transition-behavior: allow-discrete;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 100;
     }
 
     .definition-word {
       visibility: hidden;
-      display: none;
     }
   }
 }
