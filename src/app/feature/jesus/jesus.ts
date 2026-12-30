@@ -1,11 +1,18 @@
 import {Component, ChangeDetectionStrategy} from '@angular/core';
 import {JesusSubMenu} from "./jesus-sub-menu/jesus-sub-menu";
 import {BasePageWithSubtitle} from '@core/base-page-with-subtitle/base-page-with-subtitle';
+import {Book} from '@core/book';
+import {matt_6_16_17} from '@books/Matthew/matt_3';
+import {mark_1_9_11} from '@books/Mark/mark_1';
+import {luke_3_21_22} from '@books/Luke/luke_3';
+import {john_10_30} from '@books/John/john_10';
+import {john_11_4} from '@books/John/john_11';
 
 @Component({
   selector: 'app-jesus',
   imports: [
-    JesusSubMenu
+    JesusSubMenu,
+    Book
   ],
   templateUrl: './jesus.html',
   changeDetection: ChangeDetectionStrategy.Eager,
@@ -14,4 +21,9 @@ import {BasePageWithSubtitle} from '@core/base-page-with-subtitle/base-page-with
 export class Jesus extends BasePageWithSubtitle {
     override pageSubtitle = "Jesus";
 
+  protected readonly matt_6_16_17 = matt_6_16_17;
+  protected readonly mark_1_9_11 = mark_1_9_11;
+  protected readonly luke_3_21_22 = luke_3_21_22;
+  protected readonly john_10_30 = john_10_30;
+  protected readonly john_11_4 = john_11_4;
 }
