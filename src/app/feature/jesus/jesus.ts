@@ -7,6 +7,7 @@ import {mark_1_9_11} from '@books/Mark/mark_1';
 import {luke_3_21_22} from '@books/Luke/luke_3';
 import {john_10_30} from '@books/John/john_10';
 import {john_11_4} from '@books/John/john_11';
+import {john_3_16_18} from '@books/John/john_3';
 
 @Component({
   selector: 'app-jesus',
@@ -26,4 +27,5 @@ export class Jesus extends BasePageWithSubtitle {
   protected readonly luke_3_21_22 = luke_3_21_22;
   protected readonly john_10_30 = john_10_30;
   protected readonly john_11_4 = john_11_4;
+  protected readonly john_3_16_18 = john_3_16_18;
 }

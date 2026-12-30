@@ -32,7 +32,7 @@ export const john_10_27_29 = new BookData(
 );
 
 export const john_10_30 = new BookData(
-  "John 10:30 NKJV",
+  "John 10:30 LSB",
   "30 I and the Father are one.”",
   "Bibles, Steadfast; Foundation, The Lockman . The Legacy Standard Bible - LSB (p. 3595). 316 Publishing, Inc.. Kindle Edition. "
 );
