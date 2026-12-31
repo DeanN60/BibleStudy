@@ -8,6 +8,12 @@ export const salvation_routes: Routes = [
     title: 'Salvation'
   },
   {
+    path: 'assurance',
+    loadComponent: () => import('./assurance/assurance')
+      .then(m => m.Assurance),
+    title: 'Assurance'
+  },
+  {
     path: 'gift-of-god',
     loadComponent: () => import('./gift-of-god/gift-of-god')
       .then(m => m.GiftOfGod),
