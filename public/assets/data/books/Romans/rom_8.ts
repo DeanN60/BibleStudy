@@ -12,6 +12,13 @@ export const rom_8_7_8 = new BookData(
   "Bibles, Steadfast; Foundation, The Lockman . The Legacy Standard Bible - LSB (p. 3782). 316 Publishing, Inc.. Kindle Edition."
 );
 
+export const rom_8_15_16 = new BookData(
+  "Romans 8:15-16 LSB",
+  "15 For you have not received a spirit of slavery leading to fear again, but you have received the Spirit of adoption as sons by whom we cry out, “Abba! Father!” " +
+  "16 The Spirit Himself testifies with our spirit that we are children of God,",
+  "Bibles, Steadfast; Foundation, The Lockman . The Legacy Standard Bible - LSB (p. 3782). 316 Publishing, Inc.. Kindle Edition."
+);
+
 export const rom_8_29_30 = new BookData(
   "Romans 8:29,30 LSB",
   "29 Because those whom He foreknew, He also predestined to become conformed to the image of His Son, so that He would be the firstborn among many brothers; 30 and those whom He predestined, He also called; and those whom He called, He also justified; and those whom He justified, He also glorified.",
