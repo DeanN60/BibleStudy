@@ -5,7 +5,7 @@ import {Book} from '@core/book';
 import {MockFiveSolasSubMenu} from '@mock/mock-five-solas-sub-menu';
 import {MockBook} from '@mock/mock-book';
 import {john_14_6} from '@books/John/john_14';
-import {iJohn_5_11_12} from '@books/I John/iJohn_5';
+import {iJohn_5_11_13} from '@books/I John/iJohn_5';
 import {provideRouter} from '@angular/router';
 import {provideHttpClient} from '@angular/common/http';
 import {provideHttpClientTesting} from '@angular/common/http/testing';
@@ -46,6 +46,6 @@ describe('SolaChristus Component', () => {
 
   it('should bind the scripture constants correctly', () => {
     expect(component['john_14_6']).toEqual(john_14_6);
-    expect(component['iJohn_5_11_12']).toEqual(iJohn_5_11_12);
+    expect(component['iJohn_5_11_13']).toEqual(iJohn_5_11_13);
   });
 });

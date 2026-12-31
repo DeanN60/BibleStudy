@@ -3,7 +3,7 @@ import {BasePageWithSubtitle} from '@core/base-page-with-subtitle/base-page-with
 import {FiveSolasSubMenu} from '../five-solas-sub-menu/five-solas-sub-menu';
 import {Book} from '@core/book';
 import {john_14_6} from '@books/John/john_14';
-import {iJohn_5_11_12} from '@books/I John/iJohn_5';
+import {iJohn_5_11_13} from '@books/I John/iJohn_5';
 
 @Component({
   selector: 'app-sola-christus',
@@ -18,5 +18,5 @@ export class SolaChristus extends BasePageWithSubtitle {
     override pageSubtitle = 'Sola Christus';
 
   protected readonly john_14_6 = john_14_6;
-  protected readonly iJohn_5_11_12 = iJohn_5_11_12;
+  protected readonly iJohn_5_11_13 = iJohn_5_11_13;
 }
